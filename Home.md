@@ -11,4 +11,4 @@ Before explain just some requirement ❗ :
 * Https
 * DotEnv
 
-_My Code is based on NodeJS with the package of yagop ( Node-Telegram-Bot-Api ) and all others packages I have used ! ✔️ _
+_My Code is based on NodeJS with the package of yagop ( Node-Telegram-Bot-Api ) and all others packages I have used !_ ✔️ 
