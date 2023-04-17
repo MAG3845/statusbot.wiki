@@ -4,6 +4,7 @@ Before explain just some requirement ❗ :
 
 * NodeJS 18 >=
 * NodeJS Server  
+* Telegram bot, just DM --> @botfather 
 
 **Some Package ☑️ :**
 * Node-Telegram-Bot-Api
